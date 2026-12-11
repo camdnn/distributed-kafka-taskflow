@@ -1,0 +1,18 @@
+# Compiled binaries
+/monitor
+/cmd/*/monitor
+/cmd/*/producer
+/cmd/*/worker
+/cmd/*/retry-handler
+/cmd/*/testconsumer
+/cmd/*/testproducer
+/inject/inject
+/bin/
+*.exe
+*.test
+*.out
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
