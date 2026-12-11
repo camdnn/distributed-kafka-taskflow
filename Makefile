@@ -2,7 +2,7 @@
 COMPOSE := docker compose -f deployments/docker-compose.yml
 BOOTSTRAP := localhost:9092
 
-.PHONY: up down topics worker ingest retry monitor logs ps clean \
+.PHONY: up down topics worker producer retry monitor logs ps clean \
         watch-status watch-results watch-alerts watch-dlq inject-emergency inject-bad
 
 ## --- Infrastructure ---
