@@ -25,8 +25,8 @@ func TestTaskRoundTrip(t *testing.T) {
 		t.Errorf("Type mismatch, got: %q, want :%q", got.Type, orig.Type)
 	}
 
-	if got.Attempt != orig.Attempt {
-		t.Errorf("Attempt mismatch, got: %d, want :%d", got.Attempt, orig.Attempt)
+	if got.Attempts != orig.Attempts {
+		t.Errorf("Attempts mismatch, got: %d, want :%d", got.Attempts, orig.Attempts)
 	}
 
 	if !got.CreatedAt.Equal(orig.CreatedAt) {

@@ -2,6 +2,13 @@
 
 Developers: Camden Mann and Roan Morgan
 
+## Contributions
+
+**Roan Morgan**
+- ADS-B ingest producer (`cmd/producer`, `internal/adsb`): pulls aircraft data and publishes it to the task topic
+- Sample ADS-B dataset (`data/sample-adsb.ndjson`)
+- Live ATC web dashboard (`cmd/monitor`, `internal/monitor`, `web/monitor`)
+
 ## Main Components
 
 ### Two Types of Producer:
